@@ -1,0 +1,14 @@
+[project]
+name = "mcp-identity"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mcp[cli]>=1.28.0",
+    "PyJWT[crypto]>=2.8.0",
+]
+
+[project.scripts]
+mywork-identity = "mywork_identity.server:main"
+
